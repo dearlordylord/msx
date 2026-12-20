@@ -1,7 +1,7 @@
 {
   "name": "Мой телевизор",
   "version": "2026.12.20.13",
-  "parameter": "content:https://dearlordylord.github.io/lampa/msx/menu.json?v=15",
+  "parameter": "content:https://dearlordylord.github.io/lampa/msx/menu.json?v=userpath-baseline13",
   "welcome": "none",
   "launcher": {
     "icon": "movie",
